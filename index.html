@@ -61,7 +61,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero::after{content:"";position:absolute;right:-10%;top:-10%;width:65%;height:110%;z-index:-1;pointer-events:none;background:radial-gradient(40% 45% at 55% 45%,var(--glow),transparent 70%),radial-gradient(30% 35% at 30% 75%,color-mix(in srgb,#F5C08A 45%,transparent),transparent 70%);filter:blur(10px)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;min-height:min(760px,calc(100svh - 120px))}
 .hero h1{font-size:clamp(46px,6vw,86px);line-height:.95;margin:20px 0 22px;font-weight:800;font-stretch:86%;letter-spacing:-.045em}
-.hero .lead{font-size:clamp(18px,1.7vw,21px);color:var(--ink-2);max-width:34ch;margin:0 0 32px;line-height:1.45}
+.hero .lead{font-size:clamp(18px,1.7vw,21px);color:var(--ink-2);max-width:34ch;margin:0 0 10px;line-height:1.45}
+.hero .fresh{font-size:15px;font-weight:600;color:var(--ink-2);opacity:.8;margin:0 0 32px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .mini{display:flex;gap:28px;margin-top:40px;color:var(--ink-2);font-size:14px}
 .mini b{display:block;font:700 26px/1.1 var(--display);color:var(--ink);letter-spacing:-.02em}
@@ -199,6 +200,7 @@ footer .spacer{flex:1}
     <span class="kicker">For iPhone · Coming soon to the App Store</span>
     <h1>Dinner, one step <span class="grad">at a time.</span></h1>
     <p class="lead">1,000+ recipes from 51 countries, cooked along with a friendly chef bear.</p>
+    <p class="fresh">New recipes and countries added every month.</p>
     <div class="cta">
       <a class="btn btn-dark" href="#features">See what it does</a>
       <a class="btn btn-ghost" href="#faq">Questions</a>
@@ -240,7 +242,7 @@ footer .spacer{flex:1}
 
 <section id="faq"><div class="wrap">
   <h2 class="sec-h">Questions</h2>
-  <div class="faq"><details><summary>Is CookingBear free?</summary><p>Yes. All 1,000+ recipes and cooking step by step with the bear are free. CookingBear Plus adds unlimited planning, fridge scans, imports, questions to the bear, Twists, Cooking School and Kids' Kitchen. The yearly plan starts with a free trial.</p></details><details><summary>How do I cancel my subscription?</summary><p>On your iPhone, open Settings, tap your name, then Subscriptions, and choose CookingBear. Cancel at least 24 hours before it renews and you won't be charged again.</p></details><details><summary>How do I get a refund?</summary><p>Apple handles all payments and refunds. Ask for one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. <a href="subscriptions.html">Subscriptions and refunds</a> has the details.</p></details><details><summary>I paid but I don't see Plus.</summary><p>Open the Plus screen in the app and tap Restore Purchases, signed in with the Apple ID you bought it with.</p></details><details><summary>How do I delete my data?</summary><p>In the app, go to Profile, then Legal and privacy, then Delete all my data. Deleting the app removes it too. We hold no copy.</p></details><details><summary>Something isn't working.</summary><p>Email <a href="mailto:cookingbearsupport@gmail.com">cookingbearsupport@gmail.com</a> with your iPhone model and what happened, and we'll reply.</p></details></div>
+  <div class="faq"><details><summary>Is CookingBear free?</summary><p>Yes. All 1,000+ recipes, with new ones added every month, and cooking step by step with the bear are free. CookingBear Plus adds unlimited planning, fridge scans, imports, questions to the bear, Twists, Cooking School and Kids' Kitchen. The yearly plan starts with a free trial.</p></details><details><summary>How do I cancel my subscription?</summary><p>On your iPhone, open Settings, tap your name, then Subscriptions, and choose CookingBear. Cancel at least 24 hours before it renews and you won't be charged again.</p></details><details><summary>How do I get a refund?</summary><p>Apple handles all payments and refunds. Ask for one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. <a href="subscriptions.html">Subscriptions and refunds</a> has the details.</p></details><details><summary>I paid but I don't see Plus.</summary><p>Open the Plus screen in the app and tap Restore Purchases, signed in with the Apple ID you bought it with.</p></details><details><summary>How do I delete my data?</summary><p>In the app, go to Profile, then Legal and privacy, then Delete all my data. Deleting the app removes it too. We hold no copy.</p></details><details><summary>Something isn't working.</summary><p>Email <a href="mailto:cookingbearsupport@gmail.com">cookingbearsupport@gmail.com</a> with your iPhone model and what happened, and we'll reply.</p></details></div>
 </div></section>
 
 <section id="contact" style="padding-top:0"><div class="wrap">
