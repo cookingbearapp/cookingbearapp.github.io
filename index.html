@@ -63,7 +63,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero h1{font-size:clamp(46px,6vw,86px);line-height:.95;margin:20px 0 22px;font-weight:800;font-stretch:86%;letter-spacing:-.045em}
 .hero .lead{font-size:clamp(18px,1.7vw,21px);color:var(--ink-2);max-width:34ch;margin:0 0 10px;line-height:1.45}
 .hero .fresh{font-size:15px;font-weight:600;color:var(--ink-2);opacity:.8;margin:0 0 32px}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.store{display:inline-flex;border-radius:10px;min-height:44px}.store img{height:54px;width:auto;display:block}
 .mini{display:flex;gap:28px;margin-top:40px;color:var(--ink-2);font-size:14px}
 .mini b{display:block;font:700 26px/1.1 var(--display);color:var(--ink);letter-spacing:-.02em}
 .phones{position:relative;height:clamp(520px,48vw,660px)}
@@ -197,13 +198,13 @@ footer .spacer{flex:1}
 <main>
 <section class="hero"><div class="wrap">
   <div>
-    <span class="kicker">For iPhone · Coming soon to the App Store</span>
+    <span class="kicker">For iPhone · Now on the App Store</span>
     <h1>Dinner, one step <span class="grad">at a time.</span></h1>
     <p class="lead">1,000+ recipes from 51 countries, cooked along with a friendly chef bear.</p>
     <p class="fresh">New recipes and countries added every month.</p>
     <div class="cta">
-      <a class="btn btn-dark" href="#features">See what it does</a>
-      <a class="btn btn-ghost" href="#faq">Questions</a>
+      <a class="store" href="https://apps.apple.com/app/id6846595823"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>
+      <a class="btn btn-ghost" href="#features">See what it does</a>
     </div>
     <div class="mini" aria-label="At a glance">
       <div><b>1,000+</b>recipes, all free</div>
